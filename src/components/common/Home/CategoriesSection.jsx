@@ -3,8 +3,7 @@ import { Link } from "react-router-dom";
 const categories = [
   { name: "Electronics", description: "Tech for everyday life", symbol: "⌘" },
   { name: "Fashion", description: "Your style, your statement", symbol: "◇" },
-  { name: "Gaming", description: "Keep you inner child alive
-    ", symbol: "⌂" },
+  { name: "Gaming", description: "Keep you inner child alive", symbol: "⌂" },
   { name: "Accessories", description: "The finishing touches", symbol: "◈" },
 ];
 
@@ -19,7 +18,7 @@ const CategoriesSection = () => (
       </div>
 
       <Link to="/products" className="ck-text-link">
-
+        {" "}
         Explore all products ↗
       </Link>
     </div>
