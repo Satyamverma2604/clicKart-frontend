@@ -97,7 +97,7 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <[YOUR_GITHUB_REPOSITORY_URL](https://github.com/Satyamverma2604/clicKart-frontend)>
+git clone https://github.com/Satyamverma2604/clicKart-frontend.git
 ```
 
 ### 2. Navigate to the Project Directory
