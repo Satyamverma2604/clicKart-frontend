@@ -1,0 +1,344 @@
+.admin-settings {
+    padding: 28px;
+    min-height: 100%;
+    background: var(--admin-page-bg);
+    color: var(--admin-text);
+}
+
+.settings-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.settings-heading h1 {
+    font-size: 26px;
+    margin: 0 0 7px;
+}
+
+.settings-heading p,
+.settings-section>p {
+    color: var(--admin-muted);
+    margin: 0;
+    font-size: 14px;
+}
+
+.settings-reset-btn,
+.settings-save-btn,
+.settings-theme-btn {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.settings-reset-btn {
+    background: var(--admin-hover-bg);
+    color: var(--admin-text);
+}
+
+.settings-container {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.settings-sidebar,
+.settings-content {
+    background: var(--admin-card-bg);
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+}
+
+.settings-sidebar {
+    padding: 12px;
+}
+
+.settings-tab {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--admin-muted);
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.settings-tab.active {
+    background: var(--admin-hover-bg);
+    color: var(--admin-text);
+    font-weight: 600;
+}
+
+.settings-content {
+    padding: 25px;
+}
+
+.settings-section h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.settings-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.settings-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.settings-field label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.settings-field input,
+.settings-field select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--admin-border);
+    border-radius: 8px;
+    background: var(--admin-page-bg);
+    color: var(--admin-text);
+    outline: none;
+}
+
+.settings-field input:focus,
+.settings-field select:focus {
+    border-color: #678cd1;
+}
+
+.settings-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding: 18px;
+    background: var(--admin-page-bg);
+    border-radius: 10px;
+}
+
+.settings-avatar {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #678cd1;
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.settings-profile h3 {
+    margin: 0 0 5px;
+}
+
+.settings-profile span {
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.settings-note {
+    margin-top: 20px;
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.settings-toggle-row,
+.settings-theme-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.settings-toggle-row:first-of-type {
+    margin-top: 15px;
+}
+
+.settings-toggle-row strong,
+.settings-theme-row strong {
+    font-size: 14px;
+}
+
+.settings-toggle-row p,
+.settings-theme-row p {
+    color: var(--admin-muted);
+    font-size: 13px;
+    margin: 6px 0 0;
+}
+
+.settings-toggle-row input {
+    width: 18px;
+    height: 18px;
+    accent-color: #678cd1;
+    cursor: pointer;
+}
+
+.settings-theme-btn {
+    background: var(--admin-hover-bg);
+    color: var(--admin-text);
+}
+
+.settings-theme-btn.enabled,
+.settings-save-btn {
+    background: #678cd1;
+    color: white;
+}
+
+.settings-save-btn:hover {
+    background: #5278bd;
+}
+
+.settings-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+@media (max-width: 768px) {
+    .admin-settings {
+        padding: 18px;
+    }
+
+    .settings-container {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-sidebar {
+        display: flex;
+        overflow-x: auto;
+        gap: 5px;
+    }
+
+    .settings-tab {
+        width: auto;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 520px) {
+    .settings-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .settings-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-content {
+        padding: 18px;
+    }
+}
+
+
+/* Admin Profile Actions */
+
+.settings-profile-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+.settings-profile-actions .settings-save-btn {
+    min-width: 150px;
+}
+
+.settings-profile-actions .settings-save-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Password & Security Card */
+
+.settings-password-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 22px;
+    background: var(--admin-hover-bg);
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+}
+
+.settings-password-card h3 {
+    margin: 0 0 8px;
+    color: var(--admin-text);
+    font-size: 16px;
+}
+
+.settings-password-card p {
+    margin: 0;
+    color: var(--admin-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.settings-password-btn {
+    flex-shrink: 0;
+    padding: 11px 18px;
+    border: 1px solid #678cd1;
+    border-radius: 8px;
+    background: #eaf0fc;
+    color: #5278bd;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.settings-password-btn:hover {
+    background: #678cd1;
+    color: #ffffff;
+}
+
+.settings-profile-actions .settings-save-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #678cd1;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.settings-profile-actions .settings-save-btn:hover {
+    background: #5278bd;
+}
+
+@media (max-width: 600px) {
+    .settings-password-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .settings-password-btn {
+        width: 100%;
+    }
+
+    .settings-profile-actions .settings-save-btn {
+        width: 100%;
+    }
+}

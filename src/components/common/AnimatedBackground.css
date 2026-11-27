@@ -1,0 +1,60 @@
+.particle-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+
+    background:
+        radial-gradient(ellipse at 15% 15%,
+            color-mix(in srgb, var(--color-accent) 13%, transparent),
+            transparent 45%),
+        radial-gradient(ellipse at 85% 80%,
+            color-mix(in srgb, var(--color-primary) 12%, transparent),
+            transparent 45%),
+        var(--color-bg);
+}
+
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    background: var(--color-accent);
+    box-shadow: 0 0 12px var(--color-accent);
+    opacity: 0;
+    animation: particle-float ease-in-out infinite;
+}
+
+.particle:nth-child(3n) {
+    background: var(--color-primary);
+    box-shadow: 0 0 12px var(--color-primary);
+}
+
+@keyframes particle-float {
+
+    0%,
+    100% {
+        opacity: 0;
+        transform: translate3d(0, 18px, 0) scale(0.5);
+    }
+
+    25% {
+        opacity: 0.65;
+    }
+
+    50% {
+        opacity: 0.9;
+        transform: translate3d(15px, -22px, 0) scale(1);
+    }
+
+    75% {
+        opacity: 0.35;
+        transform: translate3d(-10px, -35px, 0) scale(0.8);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .particle {
+        animation: none;
+        opacity: 0.2;
+    }
+}

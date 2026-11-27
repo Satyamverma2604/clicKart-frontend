@@ -1,0 +1,389 @@
+/* =========================================
+   CLICKKART - PROFILE PAGE
+========================================= */
+
+.ck-profile-main {
+    min-height: 75vh;
+    padding: 45px 6%;
+    background: #f8faff;
+    color: #263653;
+}
+
+.ck-profile-container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.ck-profile-heading {
+    margin-bottom: 30px;
+}
+
+.ck-profile-heading h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+    font-weight: 700;
+    color: #263653;
+}
+
+.ck-profile-heading p {
+    margin: 0;
+    font-size: 14px;
+    color: #6d7b94;
+}
+
+/* =========================================
+   PROFILE LAYOUT
+========================================= */
+
+.ck-profile-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.ck-profile-sidebar {
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(38, 54, 83, 0.04);
+}
+
+.ck-profile-user {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #edf0f6;
+}
+
+.ck-profile-avatar {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eaf0fc;
+    color: #5278bd;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.ck-profile-user h3 {
+    margin: 0 0 5px;
+    font-size: 15px;
+    font-weight: 650;
+    color: #263653;
+    overflow-wrap: anywhere;
+}
+
+.ck-profile-user p {
+    margin: 0;
+    font-size: 12px;
+    color: #6d7b94;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   SIDEBAR NAVIGATION
+========================================= */
+
+.ck-profile-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.ck-profile-navigation button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 14px;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: #6d7b94;
+    font-size: 14px;
+    font-weight: 550;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ck-profile-navigation button span {
+    font-size: 17px;
+}
+
+.ck-profile-navigation button:hover {
+    background: #f3f6fd;
+    color: #5278bd;
+}
+
+.ck-profile-navigation button.active {
+    background: #eaf0fc;
+    color: #5278bd;
+    font-weight: 650;
+}
+
+/* =========================================
+   PROFILE CONTENT
+========================================= */
+
+.ck-profile-content {
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 4px 15px rgba(38, 54, 83, 0.04);
+}
+
+.ck-profile-content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf0f6;
+}
+
+.ck-profile-content-header h2 {
+    margin: 0 0 7px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #263653;
+}
+
+.ck-profile-content-header p {
+    margin: 0;
+    font-size: 13px;
+    color: #6d7b94;
+}
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.ck-profile-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px;
+}
+
+.ck-profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.ck-profile-field label {
+    font-size: 13px;
+    font-weight: 650;
+    color: #263653;
+}
+
+.ck-profile-field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #dce3ef;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #263653;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ck-profile-field input:focus {
+    border-color: #678cd1;
+    box-shadow: 0 0 0 3px rgba(103, 140, 209, 0.12);
+}
+
+.ck-profile-field input:disabled {
+    background: #f8faff;
+    color: #6d7b94;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.ck-profile-edit-btn,
+.ck-profile-save-btn,
+.ck-profile-cancel-btn {
+    padding: 11px 19px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ck-profile-edit-btn,
+.ck-profile-save-btn {
+    border: 1px solid #678cd1;
+    background: #678cd1;
+    color: #ffffff;
+}
+
+.ck-profile-edit-btn:hover,
+.ck-profile-save-btn:hover {
+    border-color: #5278bd;
+    background: #5278bd;
+}
+
+.ck-profile-cancel-btn {
+    border: 1px solid #dce3ef;
+    background: #ffffff;
+    color: #6d7b94;
+}
+
+.ck-profile-cancel-btn:hover {
+    background: #f3f6fd;
+    color: #263653;
+}
+
+.ck-profile-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.ck-profile-save-btn:disabled,
+.ck-profile-cancel-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   LOADING AND ERROR STATES
+========================================= */
+
+.ck-profile-loading,
+.ck-profile-error {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #6d7b94;
+    font-size: 15px;
+    text-align: center;
+}
+
+.ck-profile-error button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #678cd1;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ck-profile-error button:hover {
+    background: #5278bd;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+    .ck-profile-layout {
+        grid-template-columns: 230px 1fr;
+        gap: 18px;
+    }
+
+    .ck-profile-sidebar,
+    .ck-profile-content {
+        padding: 20px;
+    }
+
+    .ck-profile-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .ck-profile-main {
+        padding: 30px 4%;
+    }
+
+    .ck-profile-heading h1 {
+        font-size: 25px;
+    }
+
+    .ck-profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .ck-profile-sidebar {
+        padding: 16px;
+    }
+
+    .ck-profile-navigation {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .ck-profile-navigation button {
+        padding: 11px 9px;
+        font-size: 12px;
+        gap: 7px;
+    }
+
+    .ck-profile-content {
+        padding: 19px;
+    }
+
+    .ck-profile-content-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ck-profile-content-header h2 {
+        font-size: 18px;
+    }
+
+    .ck-profile-edit-btn {
+        width: 100%;
+    }
+
+    .ck-profile-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .ck-profile-form-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 380px) {
+    .ck-profile-navigation {
+        grid-template-columns: 1fr;
+    }
+
+    .ck-profile-user {
+        align-items: flex-start;
+    }
+}

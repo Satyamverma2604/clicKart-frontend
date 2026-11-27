@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+:root {
+    font-family: Inter, system-ui, Arial, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+
+    --color-primary: #1769d2;
+    --color-accent: #55d5d5;
+
+    --color-bg: #f5f8fc;
+    --color-surface: #ffffff;
+    --color-text: #172b4d;
+    --color-muted: #63748b;
+    --color-border: #dde5ef;
+
+    --color-danger: #dc2626;
+    --color-success: #15803d;
+
+    color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+    --color-primary: #4b91f7;
+    --color-accent: #55d5d5;
+
+    --color-bg: #101827;
+    --color-surface: #1b2638;
+    --color-text: #f3f7fc;
+    --color-muted: #b1bed0;
+    --color-border: #344257;
+
+    --color-danger: #f87171;
+    --color-success: #4ade80;
+
+    color-scheme: dark;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    background: var(--color-bg);
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--color-bg);
+    color: var(--color-text);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: var(--color-primary);
+}
+
+.surface {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+}
+
+.primary-button {
+    background: var(--color-primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+}
+
+.primary-button:hover {
+    filter: brightness(1.08);
+}
+
+input,
+textarea,
+select {
+    background: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+
+
+
+
+/* clicKart - Global themed scrollbar */
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #678cd1 #eaf0fc;
+}
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eaf0fc;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #678cd1;
+    border: 2px solid #eaf0fc;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5278bd;
+}
+
+/* Optional: themed scrollbar corner */
+::-webkit-scrollbar-corner {
+    background: #eaf0fc;
+}

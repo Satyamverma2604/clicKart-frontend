@@ -1,0 +1,187 @@
+/* ================================
+   ADMIN HEADER
+================================ */
+
+.admin-header {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 82px;
+    padding: 14px 30px;
+
+    background: var(--admin-header-bg, #ffffff);
+    border-bottom: 1px solid var(--admin-border, #e5eaf2);
+}
+
+/* LEFT SECTION */
+
+.admin-header-left {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.admin-header-heading h1 {
+    margin: 0;
+    color: var(--admin-text, #263653);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.admin-header-heading p {
+    margin: 5px 0 0;
+    color: var(--admin-muted, #6d7b94);
+    font-size: 12px;
+}
+
+/* MENU BUTTON */
+
+.admin-menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid var(--admin-border, #e5eaf2);
+    border-radius: 8px;
+
+    background: transparent;
+    cursor: pointer;
+}
+
+.admin-menu-toggle span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    margin: 0 auto;
+
+    border-radius: 2px;
+    background: var(--admin-text, #263653);
+}
+
+/* RIGHT SECTION */
+
+.admin-header-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+/* THEME BUTTON */
+
+.admin-theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid var(--admin-border, #e5eaf2);
+    border-radius: 50%;
+
+    background: var(--admin-card-bg, #ffffff);
+    color: var(--admin-text, #263653);
+
+    font-size: 19px;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.admin-theme-toggle:hover {
+    background: var(--admin-hover-bg, #eaf0fc);
+}
+
+/* PROFILE */
+
+.admin-header-profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.admin-header-user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: right;
+}
+
+.admin-header-user-info strong {
+    color: var(--admin-text, #263653);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-header-user-info span {
+    color: var(--admin-muted, #6d7b94);
+    font-size: 11px;
+}
+
+.admin-header-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+    background: #678cd1;
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .admin-header {
+        min-height: 72px;
+        padding: 12px 16px;
+    }
+
+    .admin-menu-toggle {
+        display: flex;
+    }
+
+    .admin-header-heading h1 {
+        font-size: 17px;
+    }
+
+    .admin-header-heading p {
+        display: none;
+    }
+
+    .admin-header-right {
+        gap: 12px;
+    }
+
+    .admin-header-user-info {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .admin-header {
+        padding: 10px;
+    }
+
+    .admin-header-left {
+        gap: 10px;
+    }
+
+    .admin-header-heading h1 {
+        font-size: 15px;
+    }
+}

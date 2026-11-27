@@ -1,0 +1,121 @@
+.ck-footer {
+    background: #edf2fc;
+    color: #34435e;
+    border-top: 1px solid #dce5f5;
+}
+
+.ck-footer-main {
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 55px 0 42px;
+    display: grid;
+    grid-template-columns: 1.7fr 1fr 1fr 1.2fr;
+    gap: 42px;
+}
+
+.ck-footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.ck-footer-brand img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.ck-footer-brand span {
+    color: #678cd1;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.ck-footer-brand-block>p {
+    max-width: 270px;
+    margin: 18px 0 0;
+    color: #687791;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.ck-footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.ck-footer-column h3 {
+    margin: 7px 0 5px;
+    color: #263956;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.ck-footer-column a,
+.ck-footer-column p {
+    margin: 0;
+    color: #687791;
+    font-size: 12px;
+    line-height: 1.7;
+    transition: color 0.2s ease;
+}
+
+.ck-footer-column a:hover {
+    color: #5278bd;
+}
+
+.ck-footer-bottom {
+    min-height: 60px;
+    padding: 16px max(24px, calc((100% - 1240px) / 2));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    border-top: 1px solid #dce5f5;
+    color: #687791;
+    font-size: 11px;
+}
+
+.ck-footer-tagline {
+    color: #5278bd;
+    font-weight: 650;
+}
+
+@media (max-width: 800px) {
+    .ck-footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 24px;
+    }
+
+    .ck-footer-brand-block {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+    .ck-footer-main {
+        width: calc(100% - 36px);
+        padding: 38px 0 30px;
+        gap: 28px 16px;
+    }
+
+    .ck-footer-column h3 {
+        font-size: 12px;
+    }
+
+    .ck-footer-column a,
+    .ck-footer-column p {
+        font-size: 11px;
+    }
+
+    .ck-footer-bottom {
+        padding: 17px 18px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 10px;
+    }
+}

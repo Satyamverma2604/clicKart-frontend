@@ -1,0 +1,83 @@
+/* ================================
+   ADMIN LAYOUT
+================================ */
+
+.admin-layout {
+    --admin-sidebar-bg: #263653;
+    --admin-header-bg: #ffffff;
+    --admin-page-bg: #f8faff;
+    --admin-card-bg: #ffffff;
+    --admin-text: #263653;
+    --admin-muted: #6d7b94;
+    --admin-border: #e5eaf2;
+    --admin-hover-bg: #eaf0fc;
+
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+
+    background: var(--admin-page-bg);
+    color: var(--admin-text);
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+/* DARK THEME */
+
+[data-theme="dark"] .admin-layout {
+    --admin-sidebar-bg: #1d2a40;
+    --admin-header-bg: #202d43;
+    --admin-page-bg: #141f30;
+    --admin-card-bg: #202d43;
+    --admin-text: #e8edf7;
+    --admin-muted: #a5b2c8;
+    --admin-border: #34435b;
+    --admin-hover-bg: #2b3b55;
+}
+
+/* MAIN CONTENT AREA */
+
+.admin-main {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+
+    margin-left: 260px;
+
+    background: var(--admin-page-bg);
+}
+
+/* PAGE CONTENT */
+
+.admin-content {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+
+    padding: 28px 30px;
+
+    background: var(--admin-page-bg);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .admin-main {
+        margin-left: 0;
+    }
+
+    .admin-content {
+        padding: 20px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-content {
+        padding: 16px 12px;
+    }
+}

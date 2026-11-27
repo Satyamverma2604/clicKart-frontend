@@ -1,0 +1,382 @@
+/* My Orders Page */
+.ck-orders-main {
+    min-height: 70vh;
+    padding: 45px 20px 70px;
+    background: #f8faff;
+}
+
+.ck-orders-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Page Heading */
+.ck-orders-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.ck-orders-heading h1 {
+    margin-bottom: 8px;
+    color: #263653;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.ck-orders-heading p {
+    color: #6d7b94;
+    font-size: 15px;
+}
+
+/* Messages */
+.ck-orders-message {
+    padding: 45px 20px;
+    text-align: center;
+    color: #6d7b94;
+    background: #ffffff;
+    border-radius: 14px;
+}
+
+.ck-orders-retry-btn {
+    margin-top: 15px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #678cd1;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ck-orders-retry-btn:hover {
+    background: #5278bd;
+}
+
+/* Empty State */
+.ck-orders-empty {
+    padding: 65px 20px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(38, 54, 83, 0.05);
+}
+
+.ck-orders-empty-icon {
+    margin-bottom: 18px;
+    font-size: 55px;
+}
+
+.ck-orders-empty h2 {
+    margin-bottom: 10px;
+    color: #263653;
+    font-size: 23px;
+}
+
+.ck-orders-empty p {
+    max-width: 450px;
+    margin: 0 auto;
+    color: #6d7b94;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Orders List */
+.ck-orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.ck-order-card {
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e8edf7;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(38, 54, 83, 0.05);
+}
+
+/* Order Header */
+.ck-order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf0f7;
+}
+
+.ck-order-header h3 {
+    margin-top: 5px;
+    color: #263653;
+    font-size: 18px;
+}
+
+.ck-order-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #6d7b94;
+    font-size: 12px;
+}
+
+.ck-order-date {
+    text-align: right;
+}
+
+.ck-order-date p {
+    color: #263653;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Order Summary */
+.ck-order-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 22px 0;
+}
+
+.ck-order-summary-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.ck-order-summary-item strong {
+    color: #263653;
+    font-size: 14px;
+}
+
+/* Status Badges */
+.ck-order-status,
+.ck-payment-status {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+/* Order Status */
+.ck-order-status.pending {
+    background: #fff4dc;
+    color: #a66a00;
+}
+
+.ck-order-status.confirmed {
+    background: #e5f0ff;
+    color: #2764b5;
+}
+
+.ck-order-status.shipped {
+    background: #eee8ff;
+    color: #6741a5;
+}
+
+.ck-order-status.delivered {
+    background: #e3f7eb;
+    color: #21834b;
+}
+
+.ck-order-status.cancelled {
+    background: #ffe8e8;
+    color: #c03939;
+}
+
+/* Payment Status */
+.ck-payment-status.pending {
+    background: #fff4dc;
+    color: #a66a00;
+}
+
+.ck-payment-status.paid {
+    background: #e3f7eb;
+    color: #21834b;
+}
+
+.ck-payment-status.failed {
+    background: #ffe8e8;
+    color: #c03939;
+}
+
+.ck-payment-status.refunded {
+    background: #e5f0ff;
+    color: #2764b5;
+}
+
+.ck-order-status.unknown,
+.ck-payment-status.unknown {
+    background: #edf0f7;
+    color: #6d7b94;
+}
+
+/* Order Actions */
+.ck-order-actions {
+    display: flex;
+    gap: 12px;
+    padding-top: 17px;
+    border-top: 1px solid #edf0f7;
+}
+
+.ck-order-details-btn,
+.ck-order-cancel-btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.ck-order-details-btn {
+    background: #eaf0fc;
+    color: #5278bd;
+}
+
+.ck-order-details-btn:hover {
+    background: #dce7fa;
+}
+
+.ck-order-cancel-btn {
+    background: #fff0f0;
+    color: #dc3545;
+}
+
+.ck-order-cancel-btn:hover {
+    background: #ffe0e0;
+}
+
+.ck-order-cancel-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Expanded Order Details */
+.ck-order-details {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8faff;
+    border-radius: 10px;
+}
+
+.ck-order-details>h3 {
+    margin-bottom: 18px;
+    color: #263653;
+    font-size: 17px;
+}
+
+.ck-order-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ck-order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e5eaf3;
+}
+
+.ck-order-item-info h4 {
+    margin-bottom: 7px;
+    color: #263653;
+    font-size: 14px;
+}
+
+.ck-order-item-info p {
+    margin-top: 4px;
+    color: #6d7b94;
+    font-size: 12px;
+}
+
+.ck-order-item>strong {
+    color: #263653;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.ck-order-details-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 0;
+    color: #263653;
+    font-size: 15px;
+    font-weight: 700;
+    border-bottom: 1px solid #e5eaf3;
+}
+
+.ck-order-shipping {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 15px;
+    color: #6d7b94;
+    font-size: 13px;
+}
+
+.ck-order-shipping strong {
+    color: #263653;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .ck-orders-main {
+        padding: 30px 16px 50px;
+    }
+
+    .ck-orders-heading h1 {
+        font-size: 25px;
+    }
+
+    .ck-order-card {
+        padding: 18px;
+    }
+
+    .ck-order-summary {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .ck-orders-heading h1 {
+        font-size: 23px;
+    }
+
+    .ck-order-header {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .ck-order-header h3 {
+        font-size: 16px;
+    }
+
+    .ck-order-summary {
+        gap: 18px 10px;
+    }
+
+    .ck-order-actions {
+        flex-direction: column;
+    }
+
+    .ck-order-actions button {
+        width: 100%;
+    }
+
+    .ck-order-details {
+        padding: 15px;
+    }
+
+    .ck-order-shipping {
+        flex-direction: column;
+    }
+}

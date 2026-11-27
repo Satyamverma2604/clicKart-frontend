@@ -1,0 +1,477 @@
+/* ================================
+   ADMIN DASHBOARD
+================================ */
+
+.admin-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    width: 100%;
+}
+
+/* PAGE INTRODUCTION */
+
+.dashboard-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.dashboard-welcome h2 {
+    margin: 0;
+    color: var(--admin-text);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.dashboard-welcome p {
+    margin: 7px 0 0;
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.dashboard-refresh-button {
+    padding: 10px 16px;
+    border: 1px solid var(--admin-border);
+    border-radius: 8px;
+    background: var(--admin-card-bg);
+    color: var(--admin-text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.dashboard-refresh-button:hover {
+    border-color: #678cd1;
+    color: #678cd1;
+}
+
+/* STATISTICS */
+
+.dashboard-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.dashboard-stat-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    min-width: 0;
+    padding: 22px 20px;
+
+    background: var(--admin-card-bg);
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(38, 54, 83, 0.04);
+}
+
+.dashboard-stat-info {
+    min-width: 0;
+}
+
+.dashboard-stat-info p {
+    margin: 0 0 11px;
+    color: var(--admin-muted);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.dashboard-stat-info h3 {
+    overflow-wrap: anywhere;
+    margin: 0;
+    color: var(--admin-text);
+    font-size: clamp(19px, 2vw, 25px);
+    font-weight: 700;
+}
+
+.dashboard-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+    border-radius: 11px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.dashboard-stat-icon.revenue {
+    background: #eaf0fc;
+    color: #5278bd;
+}
+
+.dashboard-stat-icon.orders {
+    background: #e8f5ff;
+    color: #2584c7;
+}
+
+.dashboard-stat-icon.products {
+    background: #f0eaff;
+    color: #8661c5;
+}
+
+.dashboard-stat-icon.customers {
+    background: #e7f7ef;
+    color: #299b67;
+}
+
+/* SECTION HEADINGS */
+
+.dashboard-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.dashboard-section-heading h2 {
+    margin: 0;
+    color: var(--admin-text);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.dashboard-section-heading p {
+    margin: 5px 0 0;
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.dashboard-total-orders {
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: var(--admin-hover-bg);
+    color: var(--admin-text);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ORDER OVERVIEW */
+
+.dashboard-status-section {
+    padding: 23px;
+    background: var(--admin-card-bg);
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+}
+
+.dashboard-status-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.dashboard-status-card {
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid var(--admin-border);
+    border-radius: 9px;
+}
+
+.dashboard-status-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.dashboard-status-top span {
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.dashboard-status-top strong {
+    color: var(--admin-text);
+    font-size: 17px;
+}
+
+.dashboard-progress-track {
+    width: 100%;
+    height: 7px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: var(--admin-hover-bg);
+}
+
+.dashboard-progress-fill {
+    height: 100%;
+    border-radius: inherit;
+    transition: width 0.4s ease;
+}
+
+.dashboard-progress-fill.pending {
+    background: #e7a83e;
+}
+
+.dashboard-progress-fill.confirmed {
+    background: #678cd1;
+}
+
+.dashboard-progress-fill.shipped {
+    background: #9069cf;
+}
+
+.dashboard-progress-fill.delivered {
+    background: #36a477;
+}
+
+.dashboard-status-percentage {
+    display: block;
+    margin-top: 9px;
+    color: var(--admin-muted);
+    font-size: 11px;
+}
+
+/* RECENT ORDERS */
+
+.dashboard-recent-orders {
+    min-width: 0;
+    padding: 23px;
+    background: var(--admin-card-bg);
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+}
+
+.dashboard-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.dashboard-orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.dashboard-orders-table th {
+    padding: 14px 13px;
+    background: var(--admin-hover-bg);
+    color: var(--admin-muted);
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.dashboard-orders-table td {
+    padding: 15px 13px;
+    border-bottom: 1px solid var(--admin-border);
+    color: var(--admin-text);
+    font-size: 12px;
+}
+
+.dashboard-orders-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.dashboard-orders-table tbody tr:hover {
+    background: var(--admin-hover-bg);
+}
+
+/* ORDER STATUS BADGES */
+
+.dashboard-order-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.dashboard-order-status.pending {
+    background: #fff3d9;
+    color: #a66b08;
+}
+
+.dashboard-order-status.confirmed {
+    background: #eaf0fc;
+    color: #5278bd;
+}
+
+.dashboard-order-status.shipped {
+    background: #f0eaff;
+    color: #7650b5;
+}
+
+.dashboard-order-status.delivered {
+    background: #e7f7ef;
+    color: #258453;
+}
+
+.dashboard-order-status.cancelled {
+    background: #fdeaea;
+    color: #c14d4d;
+}
+
+/* EMPTY STATE */
+
+.dashboard-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 15px;
+    text-align: center;
+}
+
+.dashboard-empty-state>span {
+    color: var(--admin-muted);
+    font-size: 35px;
+}
+
+.dashboard-empty-state h3 {
+    margin: 12px 0 5px;
+    color: var(--admin-text);
+    font-size: 15px;
+}
+
+.dashboard-empty-state p {
+    margin: 0;
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+/* LOADING */
+
+.dashboard-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 350px;
+    gap: 13px;
+}
+
+.dashboard-loading p {
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.dashboard-spinner {
+    width: 35px;
+    height: 35px;
+    border: 3px solid var(--admin-border);
+    border-top-color: #678cd1;
+    border-radius: 50%;
+    animation: dashboard-spin 0.8s linear infinite;
+}
+
+@keyframes dashboard-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ERROR */
+
+.dashboard-error {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 350px;
+    text-align: center;
+}
+
+.dashboard-error h2 {
+    color: var(--admin-text);
+    font-size: 20px;
+}
+
+.dashboard-error p {
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.dashboard-error button {
+    margin-top: 12px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #678cd1;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .dashboard-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-status-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-dashboard {
+        gap: 20px;
+    }
+
+    .dashboard-welcome h2 {
+        font-size: 18px;
+    }
+
+    .dashboard-welcome p {
+        max-width: 230px;
+        line-height: 1.5;
+    }
+
+    .dashboard-stat-grid {
+        gap: 11px;
+    }
+
+    .dashboard-stat-card {
+        padding: 15px 12px;
+    }
+
+    .dashboard-stat-icon {
+        width: 37px;
+        height: 37px;
+        font-size: 18px;
+    }
+
+    .dashboard-stat-info p {
+        font-size: 11px;
+    }
+
+    .dashboard-stat-info h3 {
+        font-size: 17px;
+    }
+
+    .dashboard-status-section,
+    .dashboard-recent-orders {
+        padding: 16px 12px;
+    }
+
+    .dashboard-status-grid {
+        gap: 10px;
+    }
+
+    .dashboard-status-card {
+        padding: 11px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .dashboard-stat-grid,
+    .dashboard-status-grid {
+        grid-template-columns: 1fr;
+    }
+}
