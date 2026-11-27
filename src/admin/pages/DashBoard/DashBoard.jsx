@@ -3,7 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import { getAdminDashboard } from "../../../api/adminApi";
 import { useToast } from "../../../components/common/toast/useToast";
 
-import "./Dashboard.css";
+import "./DashBoard.css";
 
 const formatCurrency = (amount) => {
   return new Intl.NumberFormat("en-IN", {
